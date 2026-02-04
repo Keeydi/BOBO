@@ -1,0 +1,37 @@
+{
+  "name": "ar-cake-customization",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "cross-env REACT_NATIVE_PACKAGER_HOSTNAME=192.168.100.3 expo start --lan --clear",
+    "start:tunnel": "expo start --tunnel",
+    "start:clean": "expo start --clear",
+    "android": "cross-env REACT_NATIVE_PACKAGER_HOSTNAME=192.168.100.3 expo start --android --lan --clear",
+    "ios": "cross-env REACT_NATIVE_PACKAGER_HOSTNAME=192.168.100.3 expo start --ios --lan --clear",
+    "web": "expo start --web",
+    "prebuild": "expo prebuild",
+    "prebuild:clean": "expo prebuild --clean",
+    "fix-deps": "npx expo install --fix",
+    "doctor": "npx expo-doctor",
+    "reset": "rm -rf node_modules .expo && npm install && npx expo install --fix"
+  },
+  "dependencies": {
+    "expo": "~54.0.0",
+    "expo-camera": "~17.0.10",
+    "expo-gl": "~16.0.9",
+    "expo-sensors": "~15.0.8",
+    "expo-three": "^2.2.1",
+    "fbjs": "^3.0.5",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-gesture-handler": "~2.28.0",
+    "react-native-reanimated": "~4.1.1",
+    "react-native-worklets": "0.5.1",
+    "three": "^0.145.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "cross-env": "^10.1.0"
+  },
+  "private": true
+}
